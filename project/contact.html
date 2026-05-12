@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Get in touch — Niamh's Pet Care</title>
+  <meta name="description" content="Get in touch with Niamh to arrange dog walking, pet sitting or drop-in visits around Alton, Hampshire." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body data-screen-label="03 Contact">
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="inner-l"></span><span class="inner-r"></span>
+        </span>
+        Niamh&rsquo;s Pet Care
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services &amp; Pricing</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services &amp; Pricing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============ HEADER ============ -->
+  <section class="page-intro">
+    <div class="container">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Tell me about<br /><em>your animals.</em></h1>
+      <p class="lede">
+        The more you can tell me &mdash; species, names, quirks, dates &mdash;
+        the better. I&rsquo;ll come back within a day with a plan and a
+        price. There&rsquo;s a free meet &amp; greet before any first booking.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT BODY ============ -->
+  <section class="contact-body">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div class="contact-form-wrap">
+          <div id="form-success" class="form-success">
+            <div class="form-success-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 17 L13 24 L27 8"/>
+              </svg>
+            </div>
+            <h3>Got it &mdash; thank you.</h3>
+            <p>I&rsquo;ll come back to you within a day. (This is a demo form &mdash; nothing was sent.)</p>
+          </div>
+
+          <form id="contact-form" novalidate>
+            <div class="field" data-field="name">
+              <label for="f-name">Your name</label>
+              <input type="text" id="f-name" name="name" placeholder="e.g. Sam Reynolds" />
+              <div class="field-error"></div>
+            </div>
+
+            <div class="field-row">
+              <div class="field" data-field="email">
+                <label for="f-email">Email</label>
+                <input type="email" id="f-email" name="email" placeholder="you@example.com" />
+                <div class="field-error"></div>
+              </div>
+              <div class="field" data-field="phone">
+                <label for="f-phone">Phone (optional)</label>
+                <input type="tel" id="f-phone" name="phone" placeholder="07…" />
+                <div class="field-error"></div>
+              </div>
+            </div>
+
+            <div class="field" data-field="service">
+              <label>Which service?</label>
+              <div class="radio-group">
+                <label class="radio">
+                  <input type="radio" name="service" value="walking" />
+                  <span>Dog walking</span>
+                </label>
+                <label class="radio">
+                  <input type="radio" name="service" value="sitting" />
+                  <span>Pet sitting (overnight)</span>
+                </label>
+                <label class="radio">
+                  <input type="radio" name="service" value="visits" />
+                  <span>Pet visits</span>
+                </label>
+                <label class="radio">
+                  <input type="radio" name="service" value="other" />
+                  <span>Not sure yet</span>
+                </label>
+              </div>
+              <div class="field-error"></div>
+            </div>
+
+            <div class="field-row">
+              <div class="field" data-field="postcode">
+                <label for="f-postcode">Postcode</label>
+                <input type="text" id="f-postcode" name="postcode" placeholder="GU34…" />
+                <div class="field-error"></div>
+              </div>
+              <div class="field" data-field="dates">
+                <label for="f-dates">Dates (if known)</label>
+                <input type="text" id="f-dates" name="dates" placeholder="e.g. weekdays, or 12&ndash;19 Aug" />
+                <div class="field-error"></div>
+              </div>
+            </div>
+
+            <div class="field" data-field="message">
+              <label for="f-message">A bit about your pet(s)</label>
+              <textarea id="f-message" name="message" placeholder="Their names, species, ages, any quirks, what you'd like help with…"></textarea>
+              <div class="field-error"></div>
+            </div>
+
+            <div class="form-foot">
+              <button type="submit" class="btn btn-primary">Send message</button>
+              <p class="muted form-note">No spam &mdash; I&rsquo;ll only ever email you back about your booking.</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- INFO -->
+        <aside class="contact-info">
+          <div class="info-card">
+            <span class="eyebrow">Direct</span>
+            <h3>Or just say hi.</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Email</span>
+                <a href="mailto:hello@niamhspetcare.co.uk">hello@niamhspetcare.co.uk</a>
+              </li>
+              <li>
+                <span class="info-label">Text / WhatsApp</span>
+                <a href="tel:+447700900000">07700 900 000</a>
+              </li>
+              <li>
+                <span class="info-label">Instagram</span>
+                <a href="#">@niamhspetcare</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-card info-card-alt">
+            <span class="eyebrow">Hours</span>
+            <h3>When I&rsquo;m around.</h3>
+            <ul class="hours-list">
+              <li><span>Mon &ndash; Fri</span><span>7am &ndash; 7pm</span></li>
+              <li><span>Saturday</span><span>8am &ndash; 5pm</span></li>
+              <li><span>Sunday</span><span>9am &ndash; 4pm</span></li>
+              <li class="hours-note">Overnight sitting covers 24 hours.</li>
+            </ul>
+          </div>
+
+          <div class="info-card info-card-area">
+            <span class="eyebrow">Service area</span>
+            <h3>Alton + 10 miles.</h3>
+            <p class="muted">
+              Including Four Marks, Bentley, Selborne, Bentworth, Medstead,
+              Holybourne, Chawton, Lower Froyle, Beech, Ropley and
+              everywhere in between.
+            </p>
+            <p class="hand">— see you soon</p>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark"><span class="inner-l"></span><span class="inner-r"></span></span>
+            Niamh&rsquo;s Pet Care
+          </a>
+          <p>Independent pet care in and around Alton, Hampshire. Walks, sits, visits &mdash; any species, one familiar face.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#walking">Dog walking</a></li>
+            <li><a href="services.html#sitting">Pet sitting</a></li>
+            <li><a href="services.html#visits">Pet visits</a></li>
+            <li><a href="services.html#addons">Add-ons</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="contact.html">Contact form</a></li>
+            <li><a href="mailto:hello@niamhspetcare.co.uk">hello@niamhspetcare.co.uk</a></li>
+            <li>Alton, Hampshire</li>
+            <li>10 mile radius</li>
+          </ul>
+        </div>
+        <div>
+          <h4>The small print</h4>
+          <ul>
+            <li>Fully insured</li>
+            <li>References on request</li>
+            <li>Free meet &amp; greet</li>
+            <li>No agency, just me</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Niamh&rsquo;s Pet Care</span>
+        <span>Made with care in Hampshire</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
